@@ -78,7 +78,6 @@ src/
   BackgroundGradientAnimation.jsx
   *.css                 Styles
 public/                 Static files served as-is from the site root
-  Elaine_Qian_Resume.pdf
   notes/<term>/*.pdf    Course notes linked from /notes
   Noto_Sans*/           Self-hosted fonts
   qian.png              Favicon

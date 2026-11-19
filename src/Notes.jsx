@@ -67,8 +67,7 @@ function Notes() {
         <div className='footer-links'>
           <a href="https://linkedin.com/in/elaineqian/">[linkedin]</a>
           <a href="https://github.com/elainesyqian/">[github]</a>
-          <a href="/Elaine_Qian_Resume.pdf">[resume]</a>
-          <a href="mailto:elaineqian360@gmail.com">[email]</a>
+          <a href="mailto:elaineqian6@gmail.com">[email]</a>
         </div>
       </div>
     </div>
