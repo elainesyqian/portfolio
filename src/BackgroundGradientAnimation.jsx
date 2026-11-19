@@ -36,9 +36,10 @@ export function BackgroundGradientAnimation() {
   })))
 
   const raf = useRef(null)
-  const t0 = useRef(Date.now())
+  const t0 = useRef(null)
 
   useEffect(() => {
+    if (t0.current === null) t0.current = Date.now()
     const onMove  = (e) => { mouse.current = { x: e.clientX, y: e.clientY, active: true } }
     const onLeave = () => { mouse.current = { ...mouse.current, active: false } }
     window.addEventListener('mousemove', onMove)
