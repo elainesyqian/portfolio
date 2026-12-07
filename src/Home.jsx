@@ -16,7 +16,7 @@ function Home() {
       <hr />
       <ul className="bio-list">
         <li><a href="https://cs.uwaterloo.ca/">cs @ uwaterloo</a></li>
-        <li><a href="https://about.rogers.com/our-impact/ted-rogers-scholarships/">ted rogers legacy scholar</a></li>
+        <li><a href="https://about.rogers.com/our-impact/scholarships-grants/">ted rogers legacy scholar</a></li>
         {/* <li>building the code that builds a better world 🌎</li> */}
         <li>i love puzzles, film, cooking (eating), and frolicking in my spare time</li>
       </ul>
@@ -24,7 +24,7 @@ function Home() {
       <ul className="exp-list">
         <li>
           <div className="exp-row">
-            <span className="exp-title">software engineering intern @ <a href="https://www.ecobee.com/">ecobee</a></span>
+            <span className="exp-title">software engineering intern @ <a href="https://www.ecobee.com/about/">ecobee</a></span>
             <span className="date">winter 2027</span>
           </div>
           <ul className="sub-list">
